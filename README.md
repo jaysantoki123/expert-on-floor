@@ -1,12 +1,15 @@
 <div align="center">
 
-# Expert on Floor
+<img src=".github/assets/banner.svg" alt="Expert on Floor Banner" width="100%" />
+
+<br />
 
 **Digital marketplace connecting industrial businesses and learners with specialized shop-floor experts.**
 
 Full-stack mentorship & consulting platform powered by **Node.js + Express 5 + MySQL (Sequelize) + Socket.IO + WebRTC** on the backend and **Flutter** on mobile & web.
 
 <p>
+  <a href="https://github.com/jaysantoki123/expert-on-floor/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/jaysantoki123/expert-on-floor/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI" alt="CI Status" /></a>
   <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /></a>
   <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-5.x-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express 5" /></a>
   <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
@@ -259,6 +262,12 @@ flutter test
     </td>
   </tr>
 </table>
+
+---
+
+## Contributing & Community
+
+Contributions are welcome! Please review our [Contributing Guide](CONTRIBUTING.md), [Code of Conduct](CODE_OF_CONDUCT.md), and [Security Policy](SECURITY.md) before opening a pull request or reporting an issue.
 
 ---
 
