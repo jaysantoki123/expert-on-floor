@@ -9,7 +9,7 @@
 [![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Socket.IO](https://img.shields.io/badge/Socket.IO-4.x-010101?logo=socket.io&logoColor=white)](https://socket.io/)
 [![WebRTC](https://img.shields.io/badge/WebRTC-Real--Time%20Calls-333333?logo=webrtc&logoColor=white)](https://webrtc.org/)
-[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](package.json)
+[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](expert-on-floor-main/package.json)
 
 ---
 
@@ -81,30 +81,32 @@
 ## Project Structure
 
 ```text
-expert-on-floor-main/
-├── config/                 # Database (Sequelize) and Firebase Admin configuration
-├── controllers/            # Route handlers (auth, booking, call, chat, earnings, etc.)
-├── middleware/             # JWT auth, role guards, upload & validation middleware
-├── models/                 # Sequelize models (User, Expert, Booking, Payment, etc.)
-├── routes/                 # Express v1 API route modules
-├── seeders/                # Database seed scripts
-├── services/               # Cron scheduler and background services
-├── test/                   # Backend API & WebRTC/Socket verification suites
-├── frontend/               # Flutter application (Android, iOS, Web)
-│   ├── lib/
-│   │   ├── core/           # Exceptions, theme, network helpers
-│   │   ├── models/         # Dart data models
-│   │   ├── providers/      # Provider state management
-│   │   ├── repositories/   # API repository layer
-│   │   ├── screens/        # Auth, learner, expert, chat, and call screens
-│   │   ├── services/       # Auth, booking, chat, FCM, roadmap services
-│   │   ├── utils/          # API constants and validators
-│   │   └── widgets/        # Reusable UI components
-│   ├── test/               # Flutter widget and unit tests
-│   └── pubspec.yaml
-├── expert-on-floor.sql     # SQL schema dump
-├── package.json
-└── server.js               # Express + Socket.IO entry point
+expert-on-floor/
+├── README.md
+└── expert-on-floor-main/
+    ├── config/                 # Database (Sequelize) and Firebase Admin configuration
+    ├── controllers/            # Route handlers (auth, booking, call, chat, earnings, etc.)
+    ├── middleware/             # JWT auth, role guards, upload & validation middleware
+    ├── models/                 # Sequelize models (User, Expert, Booking, Payment, etc.)
+    ├── routes/                 # Express v1 API route modules
+    ├── seeders/                # Database seed scripts
+    ├── services/               # Cron scheduler and background services
+    ├── test/                   # Backend API & WebRTC/Socket verification suites
+    ├── frontend/               # Flutter application (Android, iOS, Web)
+    │   ├── lib/
+    │   │   ├── core/           # Exceptions, theme, network helpers
+    │   │   ├── models/         # Dart data models
+    │   │   ├── providers/      # Provider state management
+    │   │   ├── repositories/   # API repository layer
+    │   │   ├── screens/        # Auth, learner, expert, chat, and call screens
+    │   │   ├── services/       # Auth, booking, chat, FCM, roadmap services
+    │   │   ├── utils/          # API constants and validators
+    │   │   └── widgets/        # Reusable UI components
+    │   ├── test/               # Flutter widget and unit tests
+    │   └── pubspec.yaml
+    ├── expert-on-floor.sql     # SQL schema dump
+    ├── package.json
+    └── server.js               # Express + Socket.IO entry point
 ```
 
 ---
@@ -119,6 +121,7 @@ expert-on-floor-main/
 ### 1. Backend Setup
 
 ```bash
+cd expert-on-floor-main
 npm install
 ```
 
@@ -134,7 +137,7 @@ The API server starts with Express + Socket.IO and exposes Swagger documentation
 ### 2. Flutter Frontend Setup
 
 ```bash
-cd frontend
+cd expert-on-floor-main/frontend
 flutter pub get
 flutter run
 ```
@@ -143,7 +146,7 @@ flutter run
 
 ## Environment Variables
 
-Configure these variables in `.env` (never commit `.env` to version control):
+Configure these variables in `expert-on-floor-main/.env` (never commit `.env` to version control):
 
 | Variable | Description |
 | :--- | :--- |
@@ -183,6 +186,7 @@ All primary REST endpoints are mounted under `/v1`:
 
 ### Backend Verification Scripts
 ```bash
+cd expert-on-floor-main
 node test/services_api_verification.test.js
 node test/availability_api_verification.test.js
 node test/analytics_api_verification.test.js
@@ -191,7 +195,7 @@ node test/earnings_withdraw_verification.test.js
 
 ### Flutter Tests
 ```bash
-cd frontend
+cd expert-on-floor-main/frontend
 flutter test
 ```
 
