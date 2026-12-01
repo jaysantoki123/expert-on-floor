@@ -20,6 +20,7 @@ Full-stack mentorship & consulting platform powered by **Node.js + Express 5 + M
   <a href="https://webrtc.org/"><img src="https://img.shields.io/badge/WebRTC-Real--Time%20Calls-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC" /></a>
   <a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/Gemini%20AI-Roadmaps-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI" /></a>
   <a href="https://razorpay.com/"><img src="https://img.shields.io/badge/Razorpay-Payments%20%26%20Payouts-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay" /></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge" alt="PRs Welcome" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-ISC-blue?style=for-the-badge" alt="License: ISC" /></a>
 </p>
 
@@ -267,7 +268,11 @@ flutter test
 
 ## Contributing & Community
 
-Contributions are welcome! Please review our [Contributing Guide](CONTRIBUTING.md), [Code of Conduct](CODE_OF_CONDUCT.md), and [Security Policy](SECURITY.md) before opening a pull request or reporting an issue.
+Contributions are welcome and appreciated! Whether you're fixing a bug, improving Flutter UI, adding API tests, or enhancing documentation:
+
+1. **Star the repo** to show support and help others discover it.
+2. **Check open issues** or open a [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md) / [Bug Report](.github/ISSUE_TEMPLATE/bug_report.md).
+3. **Read the [Contributing Guide](CONTRIBUTING.md)**, [Code of Conduct](CODE_OF_CONDUCT.md), and [Security Policy](SECURITY.md) before opening a pull request.
 
 ---
 
